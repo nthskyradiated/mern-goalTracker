@@ -20,7 +20,7 @@
     "express": "^4.22.1",
     "express-async-handler": "^1.2.0",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^7.8.4"
+    "mongoose": "^7.8.14"
   },
   "devDependencies": {
     "concurrently": "^8.2.1",
